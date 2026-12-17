@@ -1,0 +1,8 @@
+{"version": "0.5.16", "tag": "v0.5.16", "commit": "4e0f7e3d", "published": "2026-12-17T00:32Z", "files": [
+{"name": "Medici-data-21ee99dfdc99.pck", "dir": "", "sha256": "21ee99dfdc997c1e3e1055ddfe78740daee99a99ab473ce2b620784f2fbb6ea6", "size": 80002496, "zip": "Medici-data-21ee99dfdc99.pck-21ee99dfdc99.locked"},
+{"name": "Medici-data-54b99eb075e5.pck", "dir": "", "sha256": "54b99eb075e59e96d01027f4cbc89750e81d81fad4f23579d07dbca46b35cfdc", "size": 39166128, "zip": "Medici-data-54b99eb075e5.pck-54b99eb075e5.locked"},
+{"name": "Medici.pck", "dir": "", "sha256": "5614e63ef12715a2a76f286525637135a245f5917896045fb66b2eb038125546", "size": 47345200, "zip": "Medici.pck-5614e63ef127.locked"},
+{"name": "Medici.x86_64", "dir": "", "sha256": "2cb27aee3f7fdf763d0ae16972f6975606959a071f4cd33f6ef1429eb8385049", "size": 28397184, "zip": "Medici.x86_64-2cb27aee3f7f.locked"},
+{"name": "libgodotsteam.linux.template_release.x86_64.so", "dir": "", "sha256": "d7fbfee849169a4bfb5e5b7d0bc4fc90223c121bf46d69dfe379b54d865ca8cf", "size": 1425200, "zip": "libgodotsteam.linux.template_release.x86_64.so-d7fbfee84916.locked"},
+{"name": "libsteam_api.so", "dir": "", "sha256": "659127fd3c36788162149006efb607ae24c08b7264259c7af52c806fa40c2b4f", "size": 123728, "zip": "libsteam_api.so-659127fd3c36.locked"}
+]}

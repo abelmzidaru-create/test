@@ -1,0 +1,45 @@
+{
+ "version": "0.5.16",
+ "commit": "4e0f7e3d",
+ "windows": {
+  "name": "Medici-Windows-0.5.16.zip",
+  "size": 205972487,
+  "sha256": "9b5d9cff43c567fbbb9443a016f4f038d02a48625d793d4d440351a5289adb67",
+  "parts": [
+   "windows-000.locked",
+   "windows-001.locked",
+   "windows-002.locked",
+   "windows-003.locked",
+   "windows-004.locked",
+   "windows-005.locked",
+   "windows-006.locked"
+  ]
+ },
+ "linux": {
+  "name": "Medici-Linux-0.5.16.tar.gz",
+  "size": 195366318,
+  "sha256": "5fd4d9e502bfc3f46c3a613abda33ebed33397abe21cd54e478687cf531472fd",
+  "parts": [
+   "linux-000.locked",
+   "linux-001.locked",
+   "linux-002.locked",
+   "linux-003.locked",
+   "linux-004.locked",
+   "linux-005.locked"
+  ]
+ },
+ "mac": {
+  "name": "Medici-macOS-0.5.16.zip",
+  "size": 229183698,
+  "sha256": "3d1e6521a7e3a1ee61f70a160b8c0a906b6df8aa1092368c0304dfb9b59417bd",
+  "parts": [
+   "mac-000.locked",
+   "mac-001.locked",
+   "mac-002.locked",
+   "mac-003.locked",
+   "mac-004.locked",
+   "mac-005.locked",
+   "mac-006.locked"
+  ]
+ }
+}

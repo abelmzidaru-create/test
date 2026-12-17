@@ -1,0 +1,8 @@
+{"version": "0.5.16", "tag": "v0.5.16", "commit": "4e0f7e3d", "published": "2026-12-17T00:32Z", "files": [
+{"name": "House of Florins- The Medici Bank", "dir": "MacOS", "sha256": "96d52f5772af51ba3d846bf918c38badbbce829759bc7afa735c6954eff9a82e", "size": 60338768, "zip": "House_of_Florins-_The_Medici_Bank-96d52f5772af.locked"},
+{"name": "House of Florins- The Medici Bank.pck", "dir": "Resources", "sha256": "5614e63ef12715a2a76f286525637135a245f5917896045fb66b2eb038125546", "size": 47345248, "zip": "House_of_Florins-_The_Medici_Bank.pck-5614e63ef127.locked"},
+{"name": "Medici-data-21ee99dfdc99.pck", "dir": "Resources", "sha256": "21ee99dfdc997c1e3e1055ddfe78740daee99a99ab473ce2b620784f2fbb6ea6", "size": 80002496, "zip": "Medici-data-21ee99dfdc99.pck-21ee99dfdc99.locked"},
+{"name": "Medici-data-54b99eb075e5.pck", "dir": "Resources", "sha256": "54b99eb075e59e96d01027f4cbc89750e81d81fad4f23579d07dbca46b35cfdc", "size": 39166128, "zip": "Medici-data-54b99eb075e5.pck-54b99eb075e5.locked"},
+{"name": "libgodotsteam.macos.template_release.universal.dylib", "dir": "Frameworks", "sha256": "38c7006d36bd47258766eb02416462428551b762f8e2cdb55f2c8ea485ebabc5", "size": 1783488, "zip": "libgodotsteam.macos.template_release.universal.dylib-38c7006d36bd.locked"},
+{"name": "libsteam_api.dylib", "dir": "Frameworks", "sha256": "f2e6e3650245a8ae9b5f4efec1c99a436f4d2d24927055febdcb99c7588a5c21", "size": 100960, "zip": "libsteam_api.dylib-f2e6e3650245.locked"}
+]}
